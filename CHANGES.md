@@ -21,6 +21,9 @@ under the Apache License 2.0. Original copyright and attribution are in
   transition with the measured kind, frame timing, duration and easing
   curve, verified against reference frames.
 - Rewrote `README.md` and `AGENTS.md` for the any-agent edition.
-- Left out the original's example case media, brand artwork and translated
-  READMEs to keep the repository small. The engine, skill and workflow are
-  otherwise the original's.
+- Everything else from the original is included: engine, skill, docs,
+  example case reports, translated READMEs, eval results and brand artwork.
+  The 71 MB of example case media binaries ship as the `examples-media`
+  release asset, fetched by `scripts/fetch_examples.sh`, because git
+  snapshots here carry text. Only the named-agent plugin folders and a
+  community QR image were left out.

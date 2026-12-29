@@ -43,6 +43,15 @@ No skill system in your agent? It still works: tell the agent to read
 `skills/rea-video/SKILL.md` in this repo and follow it. That file is the
 whole workflow.
 
+Everything the agent needs is in this repo: the engine, the skill and its
+references, the docs, the example case reports under `docs/cases/`, the
+translated READMEs and the eval results. The example media itself (case
+videos and shot frames, 71 MB of binaries) ships as a release asset:
+
+```bash
+bash scripts/fetch_examples.sh
+```
+
 Then, in your agent:
 
 ```text
